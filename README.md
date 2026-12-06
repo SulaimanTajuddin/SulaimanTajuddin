@@ -1,5 +1,5 @@
 #  About Me:
-<br>1) I’m a versatile engineer with the mixed of mechanical, electrical, control & instrumentation engineering<br> 2) Avid researcher in Data Science, Machine Learning, Deep Learning, AI, Economics & Geopolitics<br>  3) During my free time, I enjoy running, reading books, hands-on data science & AI projects
+<br>&check; I’m a versatile engineer with the mixed of mechanical, electrical, control & instrumentation engineering<br> &check; Avid researcher in Data Science, Machine Learning, Deep Learning, AI, Economics & Geopolitics<br>  &check; During my free time, I enjoy running, reading books, hands-on CAD projects and data science & AI projects
 
 
 ## 🌐 Socials:
